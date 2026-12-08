@@ -27,12 +27,18 @@ class Page(HTMLParser):
 
 assert DIST.exists(), 'Run npm run build first'
 files=[p for lang in ['en','fi'] for p in (DIST/lang).rglob('index.html')]
-assert len(files)==20, f'Expected 6 service pages + 14 video watch pages, got {len(files)}'
 media=json.loads((ROOT/'content/films.json').read_text())
 films=media['featured']+media['reels']
-assert len(films)==7 and len({f['source'] for f in films})==7
-assert set(media['selection']['latestUploadIds'])=={f['source'] for f in films}
-assert {f['source'] for f in media['existing']}=={'tAc2xctW__k','4GEdmqcDUhM','wIo0nIzf4nw'}
+sources=json.loads((ROOT/'marketing-context/youtube-video-sources.json').read_text())
+verified={record['id']: record for record in sources if record.get('collection')!='existing'}
+assert len(films)==len(verified)==8 and {f['source'] for f in films}==set(verified)
+assert set(media['selection']['latestUploadIds']+media['selection']['additionalUploadIds'])==set(verified)
+for film in films:
+    for key in ['uploadDate', 'duration', 'thumbnailUrl']:
+        assert film[key]==verified[film['source']][key], f'{film["source"]}: metadata differs from verified source'
+expected_pages=6+2*len(films)
+assert len(files)==expected_pages, f'Expected {expected_pages} pages, got {len(files)}'
+assert {f['source'] for f in media['existing']}=={'tAc2xctW__k','4GEdmqcDUhM','wIo0nIzf4nw','Lp4BW2JQHXc'}
 watch_paths={'/'+lang+'/'+('wedding-films' if lang=='en' else 'haavideot')+'/'+f['slug'][lang]+'/': (lang,f) for lang in ['en','fi'] for f in films}
 seen_titles=set()
 pages={}
@@ -74,8 +80,8 @@ for path in files:
         other=DIST/alternate['href'].removeprefix(BASE).lstrip('/')/'index.html'
         assert Page(other.read_text()).find('link',rel='alternate',href=BASE+relative), 'Language pair is not reciprocal'
     if relative in ['/en/wedding-films/', '/fi/haavideot/']:
-        assert len(page.find('iframe'))==3, 'Keep no-JavaScript fallbacks for the 3 original films'
-        assert len(page.find('a',**{'class':'film-player film-watch-link'}))==7, 'Link all 7 new uploads'
+        assert len(page.find('iframe'))==len(media['existing']), 'Keep no-JavaScript fallbacks for the older UK films'
+        assert len(page.find('a',**{'class':'film-player film-watch-link'}))==len(films), 'Link all verified uploads'
         assert len(page.find('video'))==1, 'Only the existing showreel is a local video'
         assert 'VideoObject' not in source, 'Video markup belongs on the individual watch pages'
         assert 'placeholder' not in source.lower() and 'Tulossa' not in source, 'Remove placeholder messaging'
@@ -104,19 +110,19 @@ for path in files:
         assert all(key in intro[0] for key in ['autoplay','muted','loop','playsinline'])
     if relative in ['/en/','/fi/','/en/wedding-films/','/fi/haavideot/']:
         deferred=page.find('button',**{'class':'inline-video-preview'})
-        assert len(deferred)==(1 if relative in ['/en/','/fi/'] else 3)
+        assert len(deferred)==(1 if relative in ['/en/','/fi/'] else len(media['existing']))
         assert all('src' not in a for a in deferred), 'Inline players must not load before play is clicked'
         assert {a['data-video-src'] for a in deferred}=={a['src'] for a in page.find('iframe',**{'class':'video-fallback'})}, 'Keep working no-JavaScript players'
     if 'photography/' in relative or 'haavalokuvaus/' in relative:
         assert len(page.find('figure',**{'class':'gallery-item'}))==12
 sitemap=ET.parse(DIST/'sitemap.xml')
 urls=[el.text for el in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-assert len(urls)==20 and len(set(urls))==20
+assert len(urls)==expected_pages and len(set(urls))==expected_pages
 for url in urls: assert (DIST/url.removeprefix(BASE).lstrip('/')/'index.html').exists()
 assert (DIST/'js/app.js').exists() and (DIST/'fonts/italiana-latin.woff2').exists()
 video_ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9','v':'http://www.google.com/schemas/sitemap-video/1.1'}
 entries=[entry for entry in sitemap.findall('s:url',video_ns) if entry.find('v:video',video_ns) is not None]
-assert len(entries)==14, 'Every watch page needs a video sitemap entry'
+assert len(entries)==2*len(films), 'Every watch page needs a video sitemap entry'
 for entry in entries:
     url=entry.find('s:loc',video_ns).text
     lang,film=watch_paths[url.removeprefix(BASE)]
@@ -126,4 +132,4 @@ for entry in entries:
     assert video.find('v:thumbnail_loc',video_ns).text==film['thumbnailUrl']
     assert video.find('v:publication_date',video_ns).text==film['uploadDate']
     assert video.find('v:player_loc',video_ns).text=='https://www.youtube-nocookie.com/embed/'+film['source']
-print('PASS: 20 bilingual production pages, 7 verified uploads + 3 originals, 14 watch pages with matching video metadata and sitemap entries, internal links/anchors, reciprocal languages, pricing, forms, galleries and looping intro.')
+print(f'PASS: {expected_pages} bilingual production pages, {len(films)} watch-page uploads + {len(media["existing"])} older UK films, {2*len(films)} watch pages with matching video metadata and sitemap entries, internal links/anchors, reciprocal languages, pricing, forms, galleries and looping intro.')

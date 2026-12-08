@@ -17,6 +17,10 @@
       "source": "-OtFJqj4MxU"
     },
     {
+      "name": "Rönnvikin Viinitila",
+      "source": "hjbNjzI51OI"
+    },
+    {
       "name": "Valley Side Barn",
       "source": "hendinLY4-M"
     }
@@ -27,21 +31,44 @@
         "en": "Tytherington wedding film",
         "fi": "Tytheringtonin hääelokuva"
       },
-      "source": "tAc2xctW__k"
+      "source": "tAc2xctW__k",
+      "description": {
+        "en": "Shaden and George’s wedding highlights from Tytherington. This three-minute film brings together the joy of the ceremony and quiet moments together in the garden.",
+        "fi": "Shadenin ja Georgen häät Tytheringtonissa. Kolmen minuutin hääelokuva tuo yhteen vihkimisen ilon ja hääparin yhteiset hetket puutarhassa."
+      }
     },
     {
       "title": {
-        "en": "Upton Barn & Walled Garden",
-        "fi": "Upton Barn & Walled Garden"
+        "en": "Upton Barn & Walled Garden wedding film, Devon",
+        "fi": "Häävideo Upton Barn & Walled Gardenissa, Devon"
       },
-      "source": "4GEdmqcDUhM"
+      "source": "4GEdmqcDUhM",
+      "description": {
+        "en": "A wedding film at Upton Barn & Walled Garden in Devon. Vows and speeches carry the story, with the walled garden and English countryside as the backdrop.",
+        "fi": "Häävideo Upton Barn & Walled Gardenista Devonista. Vihkivalat ja puheet kuljettavat päivän tarinaa, jonka taustalla näkyvät muurien ympäröimä puutarha ja Englannin maaseutu."
+      }
     },
     {
       "title": {
-        "en": "St Austell, Cornwall",
-        "fi": "St Austell, Cornwall"
+        "en": "St Austell wedding film, Cornwall",
+        "fi": "Häävideo St Austellissa, Cornwall"
       },
-      "source": "wIo0nIzf4nw"
+      "source": "wIo0nIzf4nw",
+      "description": {
+        "en": "A wedding film from St Austell in Cornwall. The couple’s dancing and the guests gathered around them bring the energy of the evening into the story.",
+        "fi": "Häävideo St Austellista Cornwallista. Illan tanssit ja hääparin ympärille kokoontuneet vieraat tuovat elokuvaan juhlan energiaa."
+      }
+    },
+    {
+      "title": {
+        "en": "Orchardleigh House wedding film, Somerset",
+        "fi": "Häävideo Orchardleigh Housessa, Somerset"
+      },
+      "source": "Lp4BW2JQHXc",
+      "description": {
+        "en": "Rania and Payam’s wedding highlights at Orchardleigh House in Somerset. Views of the country house and grounds sit alongside the speeches and the reactions of their loved ones.",
+        "fi": "Ranian ja Payamin häät Orchardleigh Housessa Somersetissa. Kartano puistoineen luo puitteet hääelokuvalle, jossa on tilaa myös puheille ja läheisten reaktioille."
+      }
     }
   ],
   "reels": [
@@ -62,8 +89,8 @@
         "fi": "Hääreivit The Terwa, Loppi"
       },
       "description": {
-        "en": "A 58-second wedding party reel from The Terwa in Loppi. Dancing, laughter and the energy of a celebration captured by Sonder Moments Weddings.",
-        "fi": "The Terwan hääreivit Lopella: 58 sekuntia tanssia, naurua ja juhlan energiaa. Katso Sonder Momentsin lyhyt häävideo."
+        "en": "A 58-second wedding party reel from The Terwa in Loppi. Dancing, laughter and the energy of the celebration.",
+        "fi": "The Terwan hääreivit Lopella: 58 sekuntia tanssia, naurua ja juhlan energiaa. Katso lyhyt häävideo."
       },
       "story": {
         "en": [
@@ -99,7 +126,7 @@
         "fi": "Morsiusunelmia Solo Sokos Hotel Pier 4:ssä, Helsinki"
       },
       "description": {
-        "en": "A 52-second bridal inspiration film at Solo Sokos Hotel Pier 4 in Helsinki. A glimpse of wedding-morning anticipation by Sonder Moments Weddings.",
+        "en": "A 52-second bridal inspiration film at Solo Sokos Hotel Pier 4 in Helsinki. A glimpse of wedding-morning anticipation.",
         "fi": "Morsiusunelmia Solo Sokos Hotel Pier 4:ssä Helsingissä. Katso 52 sekunnin morsiusvideo ja pieni kurkistus hääaamun tunnelmaan."
       },
       "story": {
@@ -134,8 +161,8 @@
         "fi": "Häätraileri Suomenlinnassa, Helsinki"
       },
       "description": {
-        "en": "A 36-second wedding trailer from Suomenlinna, Helsinki. Watch this short film, then explore the longer wedding highlights by Sonder Moments Weddings.",
-        "fi": "36 sekunnin häätraileri Suomenlinnasta Helsingistä. Katso lyhyt häävideo ja tutustu myös pidempään Sonder Momentsin hääelokuvaan."
+        "en": "A 36-second wedding trailer from Suomenlinna, Helsinki. Watch this short film, then explore the longer wedding highlights.",
+        "fi": "36 sekunnin häätraileri Suomenlinnasta Helsingistä. Katso lyhyt häävideo ja tutustu myös pidempään hääelokuvaan."
       },
       "story": {
         "en": [
@@ -173,8 +200,8 @@
         "fi": "Häävideo The Terwa, Loppi"
       },
       "description": {
-        "en": "Love, happy tears and a dance floor full of energy. Watch this cinematic wedding film at The Terwa in Loppi, Finland, by Sonder Moments Weddings.",
-        "fi": "Rakkautta, onnenkyyneleitä ja tanssilattia täynnä energiaa. Katso Sonder Momentsin elokuvallinen häävideo The Terwasta, Lopelta."
+        "en": "Love, happy tears and a dance floor full of energy. Watch this cinematic wedding film at The Terwa in Loppi, Finland.",
+        "fi": "Rakkautta, onnenkyyneleitä ja tanssilattia täynnä energiaa. Katso elokuvallinen häävideo The Terwasta, Lopelta."
       },
       "story": {
         "en": [
@@ -210,8 +237,8 @@
         "fi": "Häävideo Seurasaaren Juhlatalolla, Helsinki"
       },
       "description": {
-        "en": "A ferry ride, a wooden church and Helan går. Watch this Finnish wedding film at Seurasaaren Juhlatalo in Helsinki, by Sonder Moments Weddings.",
-        "fi": "Lauttamatka, puukirkko ja Helan går. Katso Sonder Momentsin häävideo Seurasaaren Juhlatalolta Helsingistä ja palaa päivän tunnelmaan."
+        "en": "A ferry ride, a wooden church and Helan går. Watch this Finnish wedding film at Seurasaaren Juhlatalo in Helsinki.",
+        "fi": "Lauttamatka, puukirkko ja Helan går. Katso häävideo Seurasaaren Juhlatalolta Helsingistä ja palaa päivän tunnelmaan."
       },
       "story": {
         "en": [
@@ -245,8 +272,8 @@
         "fi": "Häävideo Suomenlinnassa, Helsinki"
       },
       "description": {
-        "en": "Watch a four-minute wedding highlights film from Suomenlinna, Helsinki. Cinematic wedding videography by Sonder Moments Weddings.",
-        "fi": "Katso neljän minuutin häävideo Suomenlinnasta Helsingistä. Elokuvallinen häätarina ja päivän tunnelma, kuvaajana Sonder Moments Weddings."
+        "en": "Watch a four-minute wedding highlights film from Suomenlinna, Helsinki.",
+        "fi": "Katso neljän minuutin häävideo Suomenlinnasta Helsingistä ja palaa hääpäivän tunnelmaan."
       },
       "story": {
         "en": [
@@ -266,6 +293,31 @@
       ]
     },
     {
+      "source": "hjbNjzI51OI",
+      "kind": "film",
+      "venue": "Rönnvikin Viinitila",
+      "place": {
+        "en": "Laitikkala, Finland",
+        "fi": "Laitikkala, Suomi"
+      },
+      "slug": {
+        "en": "ronnvikin-viinitila-wedding-film",
+        "fi": "ronnvikin-viinitila-haavideo"
+      },
+      "title": {
+        "en": "Rönnvikin Viinitila wedding film, Laitikkala",
+        "fi": "Häävideo Rönnvikin Viinitilalla, Laitikkala"
+      },
+      "description": {
+        "en": "A heartfelt wedding at Rönnvikin Viinitila in Laitikkala, with laughter, emotional moments and a surprise performance. Watch the wedding film.",
+        "fi": "Lämpöä, naurua, herkkiä hetkiä ja yllätysesitys Rönnvikin Viinitilan häissä Laitikkalassa. Katso elokuvallinen häävideo."
+      },
+      "uploadDate": "2026-11-30T10:26:24-08:00",
+      "duration": "PT5M30S",
+      "thumbnailUrl": "https://i.ytimg.com/vi/hjbNjzI51OI/maxresdefault.jpg",
+      "related": []
+    },
+    {
       "source": "hendinLY4-M",
       "kind": "film",
       "venue": "Valley Side Barn",
@@ -282,8 +334,8 @@
         "fi": "Häävideo Valley Side Barnissa, Tiverton"
       },
       "description": {
-        "en": "From a dating app to an August wedding in the English countryside. Watch the Valley Side Barn wedding film in Tiverton by Sonder Moments Weddings.",
-        "fi": "Deittisovelluksesta elokuisiin häihin Englannin maaseudulle. Katso Sonder Momentsin häävideo Valley Side Barnista, Tivertonista."
+        "en": "From a dating app to an August wedding in the English countryside. Watch the Valley Side Barn wedding film in Tiverton.",
+        "fi": "Deittisovelluksesta elokuisiin häihin Englannin maaseudulle. Katso häävideo Valley Side Barnista, Tivertonista."
       },
       "story": {
         "en": [
@@ -312,6 +364,9 @@
       "XGbWo8vvK0E",
       "tpiBjKeqpUQ",
       "cyn8d7gmHCw"
+    ],
+    "additionalUploadIds": [
+      "hjbNjzI51OI"
     ]
   }
 }

@@ -106,5 +106,158 @@
       "  - text: Kauniit häät upeassa Suomenlinnassa Elokuvamaiset häävideot ja dokumentaarinen häävalokuvaus",
       "  - text: •"
     ]
+  },
+  {
+    "id": "hjbNjzI51OI",
+    "youtubeTitle": "Häät Rönnvikin Viinitilalla | Laitikkala | Häävideo",
+    "watchUrl": "https://www.youtube.com/watch?v=hjbNjzI51OI",
+    "uploadDate": "2026-11-30T10:26:24-08:00",
+    "duration": "PT5M30S",
+    "thumbnailUrl": "https://i.ytimg.com/vi/hjbNjzI51OI/maxresdefault.jpg",
+    "channel": "Sonder Moments Weddings",
+    "observedOn": "2026-12-08",
+    "requestedByOwner": true,
+    "metadataEvidence": {
+      "method": "Public YouTube watch page, expanded description and DOM meta tags",
+      "datePublished": "2026-11-30T10:26:24-08:00",
+      "duration": "PT5M30S",
+      "playerDisplay": "5:29",
+      "note": "Use YouTube ISO duration metadata, as for the existing films. Publication date is not the wedding date."
+    },
+    "descriptionEvidence": [
+      "Tämä kaunis ja perinteikäs hääpäivä Rönnvikin Viinitilalla oli juuri sellainen.",
+      "Päivä oli täynnä lämpöä, rakkaita ihmisiä ja pieniä hetkiä, jotka tekevät hääpäivästä ainutlaatuisen ja juuri hääparin näköisen. Herkkiä katseita, liikuttavia hetkiä, naurua sekä juhlan riemua.",
+      "Ja jos päivä ei olisi jo ollut tarpeeksi erityinen, vieraita odotti myös ihana yllätys esitys , joka toi juhlaan vielä oman ripauksen taikaa!"
+    ]
+  },
+  {
+    "id": "Lp4BW2JQHXc",
+    "collection": "existing",
+    "youtubeTitle": "Orchardleigh house || Rania & Payam Wedding Highlights Film",
+    "watchUrl": "https://www.youtube.com/watch?v=Lp4BW2JQHXc",
+    "channel": "Sonder Moments Weddings",
+    "observedOn": "2026-12-08",
+    "requestedByOwner": true,
+    "uploadDate": "2024-12-11T03:24:20-08:00",
+    "duration": "PT3M35S",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Lp4BW2JQHXc/maxresdefault.jpg",
+    "metadataEvidence": {
+      "method": "Public YouTube watch page and DOM meta tags",
+      "playerDisplay": "3:34",
+      "note": "Added alongside the older UK inline films. No standalone watch page or VideoObject is generated for this entry."
+    },
+    "reviewedOn": "2026-12-08",
+    "reviewScope": "Public title and expanded description plus sampled footage; not a complete audiovisual review.",
+    "descriptionEvidence": [
+      "Cinematic Wedding Films & Timeless photography; no wedding-specific narrative in expanded description."
+    ],
+    "visualEvidence": [
+      {
+        "at": "1:04",
+        "observation": "Aerial view of Orchardleigh House, garden and surrounding grounds."
+      },
+      {
+        "at": "2:30",
+        "observation": "Speech at the wedding table, with seated guests reacting."
+      }
+    ],
+    "locationEvidence": {
+      "Somerset": "https://www.orchardleigh.net/weddings"
+    }
+  },
+  {
+    "collection": "existing",
+    "channel": "Sonder Moments Weddings",
+    "observedOn": "2026-12-08",
+    "metadataEvidence": {
+      "method": "Public YouTube watch page, expanded description and DOM meta tags"
+    },
+    "reviewScope": "Public title and expanded description plus sampled footage; not a complete audiovisual review.",
+    "id": "tAc2xctW__k",
+    "youtubeTitle": "Wedding Highlights Film | Shaden & George",
+    "uploadDate": "2022-09-05T16:14:45-07:00",
+    "duration": "PT3M11S",
+    "descriptionEvidence": [
+      "Shaden & George's Cinematic Wedding Highlights Film"
+    ],
+    "visualEvidence": [
+      {
+        "at": "1:35",
+        "observation": "Bride and groom walking through an indoor ceremony aisle among standing guests; bride smiling."
+      },
+      {
+        "at": "2:13",
+        "observation": "Couple embracing among flowers in a garden."
+      }
+    ],
+    "locationEvidence": {
+      "Tytherington": "Owner-confirmed original film label, retained from project context; the YouTube title does not independently name the venue."
+    },
+    "watchUrl": "https://www.youtube.com/watch?v=tAc2xctW__k",
+    "thumbnailUrl": "https://i.ytimg.com/vi/tAc2xctW__k/maxresdefault.jpg"
+  },
+  {
+    "collection": "existing",
+    "channel": "Sonder Moments Weddings",
+    "observedOn": "2026-12-08",
+    "metadataEvidence": {
+      "method": "Public YouTube watch page, expanded description and DOM meta tags"
+    },
+    "reviewScope": "Public title and expanded description plus sampled footage; not a complete audiovisual review.",
+    "id": "4GEdmqcDUhM",
+    "youtubeTitle": "Upton Barn & Walled Garden || Wedding Film",
+    "uploadDate": "2023-02-01T08:51:11-08:00",
+    "duration": "PT6M48S",
+    "descriptionEvidence": [
+      "Upton Barn & Walled Garden || Wedding Film"
+    ],
+    "chapterEvidence": [
+      "Wedding vows and declarations 1:49",
+      "Exchange of rings 2:54",
+      "Groom’s speech 3:31",
+      "Best man’s tribute 4:28"
+    ],
+    "visualEvidence": [
+      {
+        "at": "3:23",
+        "observation": "Walled garden with wooden ceremony structure; countryside visible beyond the wall."
+      },
+      {
+        "at": "4:45",
+        "observation": "Wedding party seated outside; best-man speech segment."
+      }
+    ],
+    "locationEvidence": {
+      "Devon": "https://www.uptonbarn.com/contact-us/"
+    },
+    "watchUrl": "https://www.youtube.com/watch?v=4GEdmqcDUhM",
+    "thumbnailUrl": "https://i.ytimg.com/vi/4GEdmqcDUhM/maxresdefault.jpg"
+  },
+  {
+    "collection": "existing",
+    "channel": "Sonder Moments Weddings",
+    "observedOn": "2026-12-08",
+    "metadataEvidence": {
+      "method": "Public YouTube watch page, expanded description and DOM meta tags"
+    },
+    "reviewScope": "Public title and expanded description plus sampled footage; not a complete audiovisual review.",
+    "id": "wIo0nIzf4nw",
+    "youtubeTitle": "St Austell, Cornwall || Wedding Film",
+    "uploadDate": "2023-02-01T07:42:09-08:00",
+    "duration": "PT7M19S",
+    "descriptionEvidence": [
+      "St Austell, Cornwall || Wedding Film"
+    ],
+    "visualEvidence": [
+      {
+        "at": "5:07",
+        "observation": "Couple dancing indoors under coloured lighting, with guests gathered around them."
+      }
+    ],
+    "locationEvidence": {
+      "St Austell, Cornwall": "Public YouTube title; no more specific wedding venue claimed."
+    },
+    "watchUrl": "https://www.youtube.com/watch?v=wIo0nIzf4nw",
+    "thumbnailUrl": "https://i.ytimg.com/vi/wIo0nIzf4nw/maxresdefault.jpg"
   }
 ]

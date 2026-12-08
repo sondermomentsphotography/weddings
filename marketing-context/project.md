@@ -133,3 +133,35 @@ Owner authorised putting wedding films before photography in homepage positionin
 ### Preferred homepage search image — 2026-11-25
 
 Owner reported Google showing a Terwa party thumbnail for the homepage and requested the homepage wedding photograph instead. Both homepages now identify img/wedding-couple-kissing.webp (1000×667, couple under the veil) through WebPage.primaryImageOfPage as an ImageObject and matching og:image/Twitter image metadata, with dimensions and localized descriptions. The visible homepage and film thumbnails are unchanged; watch pages retain their actual film-specific thumbnails. Build and checks pass; generated-image metadata checked in both languages. This supplies a preference, not control over Google’s automated selection. Requires deployment and recrawling; no live search-result change is verified.
+
+### Rönnvikin Viinitila wedding film — 2026-12-08
+
+Owner requested the public Sonder Moments Weddings upload hjbNjzI51OI. Verified the YouTube title, expanded description, channel, thumbnail and DOM metadata on 2026-12-08. Added Finnish and English watch pages at /fi/haavideot/ronnvikin-viinitila-haavideo/ and /en/wedding-films/ronnvikin-viinitila-wedding-film/, plus collection cards, venue links and video sitemap entries. The Terwa remains first and Valley Side Barn last in the main collection. The original November selection record is preserved; this owner-selected addition is recorded separately in content/films.json and youtube-video-sources.json.
+
+YouTube gives publication timestamp 2026-11-30T10:26:24-08:00 and ISO runtime PT5M30S (the player displays 5:29). Use the metadata runtime consistently with existing films; the publication date is not a wedding date. Copy uses only details from the public description. No written watch-page story was added, in keeping with the owner's earlier request.
+
+Build and all tests pass for 22 bilingual pages, eight verified uploads plus the three originals, and 16 watch-page video sitemap entries. Existing media-size build warnings remain. Local browser verification confirmed both watch pages, the embedded thumbnail/player, language switching, rendered VideoObject, the collection card and venue link; no production analytics script loaded. Existing homepage metadata and IDE changes were preserved. Changes remain local until deployed.
+
+### Film-copy brand repetition — 2026-12-08
+
+Owner prefers natural film descriptions without repeating Sonder Moments in every card (example: “Sonder Momentsin kuvaama häätarina.”). Removed the generic credit beneath the three original films and brand attribution from the eight bilingual film descriptions. Keep descriptions focused on the wedding; normal site identity, page-title branding, original testimonials and business metadata remain appropriate. The shared content also updates matching watch-page descriptions and video sitemap text.
+
+### Orchardleigh House added to older UK films — 2026-12-08
+
+Owner requested Lp4BW2JQHXc alongside the older UK films. Public YouTube title identifies Orchardleigh House (Rania & Payam wedding highlights), on the Sonder Moments Weddings channel. Added a fourth inline film in content/films.json with English/Finnish titles, keeping the three originals and their order. Source metadata is recorded in youtube-video-sources.json with collection “existing”; it is separate from the eight standalone-watch-page uploads. No extra generic brand credit or story was added.
+
+Build and all tests pass: 22 bilingual pages, eight watch-page uploads, four older UK films and 16 video sitemap entries. Local browser verified the new card and one-click playback in both languages (Pause control and elapsed time appeared). Screenshot: /private/tmp/weddings-orchardleigh-preview.png. Existing asset-size build warnings remain. Local implementation only; no deployment or live inquiries.
+
+### Consistent central play buttons — 2026-12-08
+
+Owner requested that the intro/showreel's central play button match the other film buttons. Both now share one CSS rule for the 64 px circle, thin white border, translucent background and transition. Intro also uses the same gold hover background and inherited 16 px play symbol. Existing play/pause, hidden-control and overlay behavior is preserved. Build and tests pass; local browser confirmed matching computed styles and working intro playback/pause. Screenshot: /private/tmp/weddings-matching-play-buttons.png. Local only.
+
+### Descriptive copy for the four older UK films — 2026-12-08
+
+Owner requested analysis and SEO-relevant text for the four older films. Reviewed each public YouTube title/expanded description and sampled scenes, rather than claiming a complete audiovisual review. Added short, distinct English/Finnish descriptions under the inline films, and descriptive wedding-film headings with verified location wording. Tytherington focuses on Shaden and George's ceremony and garden moments (Tytherington remains the owner-confirmed original project label); Upton Barn on vows, speeches and the walled garden in Devon; St Austell on evening dancing in Cornwall; Orchardleigh on Rania and Payam's country-house setting and family reactions in Somerset. Verified Devon and Somerset through the venues' own websites. Scene timestamps, source metadata, geographic sources and review limits are recorded in youtube-video-sources.json under collection “existing”.
+
+The shared generator renders the new copy from content/films.json. No generic brand credits, fabricated wedding narrative, wedding dates or new standalone watch pages were added. Existing watch-page stories remain removed. Build and tests pass; local browser confirmed all eight descriptions/headings across both languages, loaded Finnish thumbnails, no English horizontal overflow and zero YouTube iframes before a play click. Screenshot: /private/tmp/weddings-uk-film-copy.png. No live deployment or ranking outcome claimed.
+
+### Confirmed wedding-film package inclusions — 2026-12-08
+
+Owner confirmed the starting film package includes a 3–5-minute wedding video, a 30–60-second reel or trailer, planning meetings (owner wording: “Suunnittelupalaverit”), drone footage when possible, and licensed music; visitors should ask about larger packages. Stored these bilingual inclusions in content/pricing.json and rendered them as a list in the film pricing card, followed by a larger-package/quote prompt. The €2,595 VAT-inclusive starting total is unchanged. Photography pricing is unchanged. Drone coverage is conditional; reel/trailer is one alternative deliverable, not two promised videos. Build and tests pass; local browser confirmed both language lists and prompts with no horizontal overflow. Screenshot: /private/tmp/weddings-film-package-pricing.png. Local only.
