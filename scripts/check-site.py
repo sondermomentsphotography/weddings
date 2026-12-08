@@ -4,6 +4,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 import json
+import html
+from decimal import Decimal
 from datetime import datetime
 import re
 import xml.etree.ElementTree as ET
@@ -28,6 +30,11 @@ class Page(HTMLParser):
 assert DIST.exists(), 'Run npm run build first'
 files=[p for lang in ['en','fi'] for p in (DIST/lang).rglob('index.html')]
 media=json.loads((ROOT/'content/films.json').read_text())
+pricing=json.loads((ROOT/'content/pricing.json').read_text())
+photo_packages=pricing['photography']['packages']
+assert [(p['sourceNet'],p['total']) for p in photo_packages]==[(690,895),(1490,1895),(1950,2495),(2300,2895)]
+assert pricing['photography']['total']==min(p['total'] for p in photo_packages)
+assert all(Decimal(p['total'])>=Decimal(p['sourceNet'])*Decimal('1.255') for p in photo_packages), 'Package totals must include VAT before rounding up'
 films=media['featured']+media['reels']
 sources=json.loads((ROOT/'marketing-context/youtube-video-sources.json').read_text())
 verified={record['id']: record for record in sources if record.get('collection')!='existing'}
@@ -115,6 +122,11 @@ for path in files:
         assert {a['data-video-src'] for a in deferred}=={a['src'] for a in page.find('iframe',**{'class':'video-fallback'})}, 'Keep working no-JavaScript players'
     if 'photography/' in relative or 'haavalokuvaus/' in relative:
         assert len(page.find('figure',**{'class':'gallery-item'}))==12
+        assert len(page.find('article',**{'class':'price-card photography-package'}))==4
+        lang='fi' if relative.startswith('/fi/') else 'en'
+        for package in photo_packages:
+            total=f"€{package['total']:,}" if lang=='en' else f"{package['total']:,}".replace(',', ' ')+' €'
+            assert total in source and all(item in html.unescape(source) for item in package['inclusions'][lang]), 'Missing photography package price or inclusions'
 sitemap=ET.parse(DIST/'sitemap.xml')
 urls=[el.text for el in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
 assert len(urls)==expected_pages and len(set(urls))==expected_pages

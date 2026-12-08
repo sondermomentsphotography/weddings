@@ -109,3 +109,14 @@ body.photo-viewer-open{overflow:hidden}
 .package-inclusions{padding-left:20px;margin:0 0 28px;list-style-type:square;font-size:.86rem;color:var(--muted)}
 .package-inclusions li{padding-left:4px;margin-bottom:8px}
 .package-inclusions li::marker{color:var(--warm)}
+
+/* Photography packages share a balanced grid with aligned inquiry buttons. */
+.photography-packages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.photography-package{display:flex;flex-direction:column;padding:32px;min-width:0}
+.photography-package h3{font-family:var(--serif);font-size:2rem;margin-bottom:12px}
+.photography-package .package-scope{min-height:3.6em;color:var(--muted)}
+.photography-package .price{font-size:3.6rem;white-space:nowrap}
+.photography-package .package-inclusions{flex:1}
+.pricing-package-note{margin-top:32px;color:var(--muted);font-size:.86rem}
+@media(max-width:1000px){.photography-packages{grid-template-columns:1fr;max-width:580px}.photography-package{max-width:none}.photography-package .package-scope{min-height:0}}
+@media(max-width:600px){.photography-package{padding:28px}.photography-package .price{font-size:3.4rem}}

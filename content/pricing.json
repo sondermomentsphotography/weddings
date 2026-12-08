@@ -2,7 +2,124 @@
   "vatPercent": 25.5,
   "photography": {
     "previous": 1450,
-    "total": 895
+    "total": 895,
+    "packages": [
+      {
+        "name": "Bronze",
+        "scope": {
+          "en": "Wedding portraits",
+          "fi": "Hääpotretit"
+        },
+        "inclusions": {
+          "en": [
+            "Planning meetings",
+            "2-hour photoshoot",
+            "30–50 edited photos",
+            "Online gallery",
+            "3 edited preview photos within 24 hours of the wedding"
+          ],
+          "fi": [
+            "Suunnittelupalaverit",
+            "2 tunnin kuvaus",
+            "30–50 editoitua kuvaa",
+            "Verkkogalleria",
+            "3 editoitua ennakkokuvaa 24 tunnin kuluessa häistä"
+          ]
+        },
+        "vatInclusiveBeforeRounding": 865.95,
+        "total": 895,
+        "sourceNet": 690
+      },
+      {
+        "name": "Silver",
+        "scope": {
+          "en": "Ceremony, portraits & reception",
+          "fi": "Vihkiminen, potretit ja hääjuhla"
+        },
+        "inclusions": {
+          "en": [
+            "Planning meetings",
+            "6 hours of coverage",
+            "400+ edited photos",
+            "Online gallery",
+            "7 edited preview photos within 24 hours of the wedding"
+          ],
+          "fi": [
+            "Suunnittelupalaverit",
+            "6 tunnin kuvaus",
+            "400+ editoitua kuvaa",
+            "Verkkogalleria",
+            "7 editoitua ennakkokuvaa 24 tunnin kuluessa häistä"
+          ]
+        },
+        "vatInclusiveBeforeRounding": 1869.95,
+        "total": 1895,
+        "sourceNet": 1490
+      },
+      {
+        "name": "Gold",
+        "scope": {
+          "en": "Ceremony, portraits & reception",
+          "fi": "Vihkiminen, potretit ja hääjuhla"
+        },
+        "inclusions": {
+          "en": [
+            "Planning meetings",
+            "8 hours of coverage",
+            "600+ edited photos",
+            "Online gallery",
+            "10 edited preview photos the day after the wedding"
+          ],
+          "fi": [
+            "Suunnittelupalaverit",
+            "8 tunnin kuvaus",
+            "600+ editoitua kuvaa",
+            "Verkkogalleria",
+            "10 editoitua ennakkokuvaa häitä seuraavana päivänä"
+          ]
+        },
+        "vatInclusiveBeforeRounding": 2447.25,
+        "total": 2495,
+        "sourceNet": 1950
+      },
+      {
+        "name": "Diamond",
+        "scope": {
+          "en": "Ceremony, portraits, reception & party",
+          "fi": "Vihkiminen, potretit, hääjuhla ja iltabileet"
+        },
+        "inclusions": {
+          "en": [
+            "Planning meetings",
+            "10 hours of coverage",
+            "600+ edited photos",
+            "Online gallery",
+            "15 edited preview photos the day after the wedding"
+          ],
+          "fi": [
+            "Suunnittelupalaverit",
+            "10 tunnin kuvaus",
+            "600+ editoitua kuvaa",
+            "Verkkogalleria",
+            "15 editoitua ennakkokuvaa häitä seuraavana päivänä"
+          ]
+        },
+        "vatInclusiveBeforeRounding": 2886.5,
+        "total": 2895,
+        "sourceNet": 2300,
+        "source": {
+          "ownerInstructionDate": "2026-12-08",
+          "note": "Diamond scope, inclusions and €2,300 net price supplied directly by the owner."
+        }
+      }
+    ],
+    "source": {
+      "file": "download/videography-price-guide-new.pdf",
+      "page": 2,
+      "ownerInstructionDate": "2026-12-08",
+      "vatMultiplier": 1.255,
+      "rounding": "Round upward to the next whole-euro amount ending in 95."
+    }
   },
   "films": {
     "previous": 2000,
@@ -24,5 +141,5 @@
       ]
     }
   },
-  "note": "Owner-approved VAT-inclusive photography starting price corrected to €895 on 2026-11-23. Film starting price remains €2,595. Existing PDF brochures have old pricing and are intentionally not linked from the updated pages."
+  "note": "Photography packages from page 2 of videography-price-guide-new.pdf, converted from owner-confirmed net prices using ×1.255 and rounded upward to amounts ending in 95 on 2026-12-08. Diamond added from the owner’s supplied €2,300 net package, with VAT and upward rounding to €2,895. All total fields are VAT-inclusive and must not be multiplied again. Film starting price remains €2,595. Original brochures retain net/historical prices and remain unlinked."
 }

@@ -125,6 +125,13 @@ def pricing(lang,kind):
     photo=kind=='photography'
     r=ROUTES[lang]
     desc=text(lang,'Every couple is different. Some of you are all about the grand romance, some of you are big on the party vibes, and some of you just want to get to the cake cutting as quickly as possible.','Jokainen pari on oman näköinen. Jotkut teistä rakastavat suurta romantiikkaa, toiset haluavat juhlatunnelmaa, ja kolmannet vain haluavat päästä kakunleikkaukseen mahdollisimman nopeasti.')
+    if photo:
+        cards = []
+        for package in PRICES['photography']['packages']:
+            total = f"€{package['total']:,}" if lang == 'en' else f"{package['total']:,}".replace(',', ' ') + ' €'
+            items = ''.join(f'<li>{e(item)}</li>' for item in package['inclusions'][lang])
+            cards.append(f'''<article class="price-card photography-package"><h3>{e(package['name'])}</h3><p class="package-scope">{e(package['scope'][lang])}</p><p class="price">{total}</p><p class="small">{text(lang,'Includes 25.5% VAT','Sisältää arvonlisäveron 25,5 %')}</p><ul class="package-inclusions">{items}</ul>{button('#contact',text(lang,'Ask about your date','Kysy hääpäivänne kuvausta'))}</article>''')
+        return f'''<section class="section pricing" id="pricing"><div class="shell"><div class="section-heading"><p class="eyebrow">{text(lang,'Wedding photography','Häävalokuvaus')}</p><h2>{text(lang,'Your day.<br><em>Your photography package.</em>','Teidän päivänne.<br><em>Teille sopiva kuvauspaketti.</em>')}</h2><p>{desc}</p></div><div class="photography-packages">{''.join(cards)}</div><p class="pricing-package-note">{text(lang,'Looking for different coverage? Ask for a photography package tailored to your wedding day.','Kaipaatko erilaista kuvauskokonaisuutta? Kysy hääpäiväänne sopivaa valokuvauspakettia.')}</p></div></section>'''
     inclusions = ''
     if not photo:
         items = ''.join(f'<li>{e(item)}</li>' for item in PRICES['films']['inclusions'][lang])
