@@ -13,6 +13,7 @@ module.exports = merge(common, {
         { from: 'img', to: 'img' },
         { from: 'css/weddings.css', to: 'css/weddings.css' },
         { from: 'js/analytics.js', to: 'js/analytics.js' },
+        { from: 'js/scheduled-content.js', to: 'js/scheduled-content.js' },
         { from: 'fonts', to: 'fonts' },
         { from: 'download', to: 'download' },
         { from: 'icon.svg', to: 'icon.svg' },

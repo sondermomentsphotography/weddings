@@ -8,6 +8,12 @@ module.exports = merge(common, {
     liveReload: true,
     hot: true,
     open: true,
-    static: ['./'],
+    static: {
+      directory: __dirname,
+      watch: {
+        // Watch site files, skipping dependencies, build output and hidden folders.
+        ignored: ['**/node_modules/**', '**/dist/**', /(^|[/\\])\../],
+      },
+    },
   },
 });

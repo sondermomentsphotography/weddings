@@ -14,6 +14,7 @@ DIMENSIONS = json.loads((ROOT / 'content/image-dimensions.json').read_text())
 MEDIA = json.loads((ROOT / 'content/films.json').read_text())
 PRICES = json.loads((ROOT / 'content/pricing.json').read_text())
 SERVICE_AREAS = json.loads((ROOT / 'content/service-areas.json').read_text())
+AWARD = json.loads((ROOT / 'content/award.json').read_text())
 ROUTES = {'en': {'home': '/en/', 'photography': '/en/wedding-photography/', 'films': '/en/wedding-films/'}, 'fi': {'home': '/fi/', 'photography': '/fi/haavalokuvaus/', 'films': '/fi/haavideot/'}}
 
 def e(s): return html.escape(str(s), quote=True)
@@ -68,6 +69,11 @@ def contact(lang, page):
 <div class="field"><label for="message">{labels[-1]}</label><textarea id="message" name="message" rows="5" required></textarea></div>
 <p class="small">{text(lang,'Your details are used to respond to your inquiry. This message is an inquiry; your booking is agreed separately.','Tietojanne käytetään yhteydenottoonne vastaamiseen. Viesti on tiedustelu; varauksesta sovitaan erikseen.')}</p>
 <button type="submit" class="button">{text(lang,'Send your message','Lähetä viesti')} <span aria-hidden="true">↗</span></button><p id="form-status" role="status" aria-live="polite"></p></form></div></section>'''
+
+def award_invitation(lang):
+    copy = AWARD[lang]
+    schedule = f'data-show-from="{e(AWARD["publishAt"])}" hidden'
+    return f'''<section class="award-invitation" id="award" aria-labelledby="award-heading" {schedule}><div class="shell award-grid"><a class="award-logo" href="{e(AWARD['url'])}"><img src="{e(copy['logo'])}" alt="{e(copy['alt'])}" width="900" height="600" loading="eager" decoding="async"></a><div class="award-copy"><p class="eyebrow">{e(AWARD['name'])}</p><h2 id="award-heading">{e(copy['heading'])}</h2><p>{e(copy['body'])}</p></div><div class="award-actions"><p class="small award-dates">{e(copy['dates'])}</p>{button(e(AWARD['url']), e(copy['cta']))}</div></div></section>'''
 
 def footer(lang):
     r=ROUTES[lang]
@@ -240,10 +246,11 @@ def document(lang,page,body,film=None):
         schema['@graph'][1]['mainEntity'] = {'@id': video_id}
         schema['@graph'].append({'@type':'VideoObject', '@id':video_id, 'name':film['title'][lang], 'description':film['description'][lang], 'thumbnailUrl':[film['thumbnailUrl']], 'uploadDate':film['uploadDate'], 'duration':film['duration'], 'embedUrl':'https://www.youtube-nocookie.com/embed/'+film['source'], 'url':url, 'publisher':{'@id':BASE+'/#business'}, 'mainEntityOfPage':{'@id':url+'#page'}})
         schema['@graph'].append({'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':text(lang,'Home','Etusivu'),'item':BASE+ROUTES[lang]['home']},{'@type':'ListItem','position':2,'name':text(lang,'Wedding films','Häävideot'),'item':BASE+ROUTES[lang]['films']},{'@type':'ListItem','position':3,'name':film['title'][lang],'item':url}]})
+    body = body.replace('<main id="main">', f'<main id="main">{award_invitation(lang)}', 1)
     language_paths = {other: film_path(other, film) if film else ROUTES[other][page] for other in ['en','fi']}
     alternates=''.join(f'<link rel="alternate" hreflang="{other}" href="{BASE+language_paths[other]}">' for other in ['en','fi'])
     return f'''<!doctype html>
-<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title><meta name="description" content="{e(description)}"><meta name="theme-color" content="#ffffff"><meta name="robots" content="index,follow"><link rel="canonical" href="{url}">{alternates}<link rel="alternate" hreflang="x-default" href="{BASE+language_paths['en']}"><meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{e(share_image)}">{image_meta}<meta property="og:locale" content="{text(lang,'en_GB','fi_FI')}"><meta property="og:site_name" content="Sonder Moments Weddings"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon_32x32.png"><link rel="manifest" href="/site.webmanifest"><link rel="preload" href="/fonts/italiana-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/weddings.css"><script type="application/ld+json">{json.dumps(schema,ensure_ascii=False)}</script><script src="/js/analytics.js" defer></script><script src="/js/app.js" defer></script></head><body data-page="{page}">{header(lang,page,language_paths['fi' if lang == 'en' else 'en'])}{body}{footer(lang)}</body></html>'''
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title><meta name="description" content="{e(description)}"><meta name="theme-color" content="#ffffff"><meta name="robots" content="index,follow"><link rel="canonical" href="{url}">{alternates}<link rel="alternate" hreflang="x-default" href="{BASE+language_paths['en']}"><meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{e(share_image)}">{image_meta}<meta property="og:locale" content="{text(lang,'en_GB','fi_FI')}"><meta property="og:site_name" content="Sonder Moments Weddings"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon_32x32.png"><link rel="manifest" href="/site.webmanifest"><link rel="preload" href="/fonts/italiana-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/weddings.css"><script type="application/ld+json">{json.dumps(schema,ensure_ascii=False)}</script><script src="/js/scheduled-content.js" defer></script><script src="/js/analytics.js" defer></script><script src="/js/app.js" defer></script></head><body data-page="{page}">{header(lang,page,language_paths['fi' if lang == 'en' else 'en'])}{body}{footer(lang)}</body></html>'''
 
 for lang in ['en','fi']:
     for page, path in ROUTES[lang].items():

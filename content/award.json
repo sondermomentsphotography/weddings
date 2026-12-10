@@ -1,0 +1,23 @@
+{
+  "name": "Vuoden hääyritys 2027",
+  "url": "https://www.lovemedo.fi/l/vhy2027/",
+  "publishAt": "2026-12-11T12:00:00+02:00",
+  "votingStarts": "2026-12-11",
+  "votingEnds": "2026-12-26",
+  "fi": {
+    "logo": "/img/vuoden-haa-yritys/Mukana_finaalissa/VHY27Mukanataustaton900x600px.png",
+    "alt": "Mukana finaalissa – Vuoden hääyritys 2027",
+    "heading": "Mukana finaalissa.",
+    "body": "Sonder Moments Weddings on Vuoden hääyritys 2027 -finalisti. Kiitos, että olette mukana tällä matkalla. Äänesi merkitsisi minulle paljon.",
+    "dates": "Yleisöäänestys 11.–26.12.2026",
+    "cta": "Äänestä Sonder Momentsia"
+  },
+  "en": {
+    "logo": "/img/vuoden-haa-yritys/English_transparent_background_materials/VHY27Inthefinalstransparent900x600px.png",
+    "alt": "In the finals – Wedding Business of the Year 2027",
+    "heading": "We’re in the finals.",
+    "body": "Sonder Moments Weddings is a finalist for Wedding Business of the Year 2027. Thank you for being part of this journey. Your vote would mean so much to me.",
+    "dates": "Public voting 11–26 December 2026",
+    "cta": "Vote for Sonder Moments"
+  }
+}
